@@ -5,7 +5,3 @@ edition = "2024"
 
 [dependencies]
 
-
-[[example]]
-name = "ch01-SpawnThread"
-path = "examples/ch01-SpawnThread.rs"
